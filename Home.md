@@ -10,7 +10,7 @@ Käyttöjäörjestelmänä on Debian 10.2. Asennus tehtiin suomeksi, jolloin saa
 | User full name | Miikka Hiivola |
 | User name | miikka |
 | User password | Q2werty |
-| Desktop enviroment | Gnome |
+| Desktop enviroment | KDE |
 
 ## VMWare Tools
 VMWare Tools: asennus ei onnistu 10.2 versioon puuttuvien kirjastojen takia. Tästä syystä asennettiin Open VM Tools.
