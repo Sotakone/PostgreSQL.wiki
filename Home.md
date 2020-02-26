@@ -75,3 +75,5 @@ apt-get update
 apt-get install webmin
 ```
 Webmin:in asennuksessa ei ole muuta huomioitavaa kuin käytettävä TCP-portti joka on `10000`.
+Liikenne tapahtuu HTTPS-protokollalla.
+
