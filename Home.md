@@ -49,3 +49,26 @@ su
 su - postgres 
 psql -c "alter user postgres with password 'StrongDBPassword'" 
 ```
+## Webmin-palvelun asennus
+
+Lisää /etc/apt/-hakemiston "sources.list"-tiedostoon:
+
+```
+deb https://download.webmin.com/download/repository sarge contrib
+```
+
+Seuraavaksi haetaan sertifikaatti-avain:
+
+```
+cd /root
+wget https://download.webmin.com/jcameron-key.asc
+apt-key add jcameron-key.asc
+```
+
+Webmin asennetaan komennoilla:
+
+```
+apt-get install apt-transport-https
+apt-get update
+apt-get install webmin
+```
