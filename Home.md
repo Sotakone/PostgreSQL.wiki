@@ -51,7 +51,7 @@ psql -c "alter user postgres with password 'StrongDBPassword'"
 ```
 ## Webmin-palvelun asennus
 
-Lisää /etc/apt/-hakemiston "sources.list"-tiedostoon:
+Lisää /etc/apt/-hakemiston `sources.list`-tiedostoon:
 
 ```
 deb https://download.webmin.com/download/repository sarge contrib
