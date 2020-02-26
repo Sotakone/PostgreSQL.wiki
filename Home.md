@@ -72,3 +72,4 @@ apt-get install apt-transport-https
 apt-get update
 apt-get install webmin
 ```
+Webmin:in asennuksessa ei ole muuta huomioitavaa kuin käytettävä portti joka on `10000`.
