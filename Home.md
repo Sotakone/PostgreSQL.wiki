@@ -77,3 +77,12 @@ apt-get install webmin
 Webmin:in asennuksessa ei ole muuta huomioitavaa kuin käytettävä TCP-portti joka on `10000`.
 Liikenne tapahtuu HTTPS-protokollalla.
 
+## PostGIS-paikkatietolaajennus
+Paikkatietokyselyjen ja funktioiden käyttö edellyttää PostGIS-laajennuksen asentamisen.
+
+```
+su -l
+apt-get update
+apt-get install postgis postgresql-11-postgis-2.5
+```
+
