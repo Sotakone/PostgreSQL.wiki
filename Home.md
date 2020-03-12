@@ -53,6 +53,11 @@ Yhteydet paikalliseen lähiverkkoon on sallittu lisääällä `pg_hba.conf`-tied
 # Allow local area network connections to all databases
 host	all	all	192.168.222.0/24	md5
 ```
+Palvelimen varsinainen verkkokortti otetaan käyttöön `postgresql.conf´-tiedostossa. Jakelun versiossa ainoastaan loopback-osoite on käytössä. Tiedostoon lisätään rivi, jolla palvelin saadaan kuuntelemaan kaikkia verkkokortteja.
+
+```
+listen_addresses = '*'
+```
 
 ## Pääkäyttäjän määrittely
 
