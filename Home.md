@@ -1,5 +1,5 @@
 # Peruskäyttöjärjestelmän asennus
-Käyttöjäörjestelmänä on Debian 10.2. Asennus tehtiin suomeksi, jolloin saatiin maa-asetukset tietokantakäyttöön sopiviksi.
+Käyttöjäörjestelmänä on Debian 10.3. Asennus tehtiin suomeksi, jolloin saatiin maa-asetukset tietokantakäyttöön sopiviksi.
 
 | Asetus | Arvo |
 |---|---|
@@ -15,7 +15,7 @@ Käyttöjäörjestelmänä on Debian 10.2. Asennus tehtiin suomeksi, jolloin saa
 | Desktop enviroment | MATE |
 
 ## VMWare Tools
-VMWare Tools: asennus ei onnistu 10.2 versioon puuttuvien kirjastojen takia. Tästä syystä asennettiin Open VM Tools.
+VMWare Tools: asennus ei onnistu 10.3 versioon puuttuvien kirjastojen takia. Tästä syystä asennettiin Open VM Tools.
 
 ```
 su -l
