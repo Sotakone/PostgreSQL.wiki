@@ -16,7 +16,7 @@ Käyttöjäörjestelmänä on Debian 10.2. Asennus tehtiin suomeksi, jolloin saa
 VMWare Tools: asennus ei onnistu 10.2 versioon puuttuvien kirjastojen takia. Tästä syystä asennettiin Open VM Tools.
 
 ```
-su
+su -l
 apt-get update
 apt-get install open-vm-tools
 ```
@@ -25,19 +25,19 @@ Koneeseen asennettiin PostgreSQL versio 11 jakelun virallisesta repositoriosta.
 
 Asentaaksesi pgAdmin 4, sinun on otettava käyttöön PostgreSQL Global Development Group (PGDG) APT -repositorio.
 ```
-su
+su -l
 apt-get install curl ca-certificates gnupg
 curl https://www.postgresql.org/media/keys/ACCC4CF8.asc | apt-key add -
 ```
 Luo sitten arkistotiedosto nimeltä /etc/apt/sources.list.d/pgdg.list ja lisää seuraava rivi tiedostoon.
 ```
-su
+su -l
 nano /etc/apt/sources.list.d/pgdg.list
 deb http://apt.postgresql.org/pub/repos/apt/ buster-pgdg main
 ```
 Päivitä nyt APT-pakettivälimuisti (mikä on pakollinen vaihe) ja asenna pgAdmin 4 -paketti seuraavasti. Pgadmin4-apache2-paketti on WSGI-sovellus.
 ```
-su
+su -l
 apt-get update
 apt-get install pgadmin4  pgadmin4-apache2
 ```
@@ -63,7 +63,7 @@ listen_addresses = '*'
 
 Lisätään käyttäjälle "postgres" pääkäyttö-salasana.
 ```
-su
+su -l
 su - postgres 
 psql -c "alter user postgres with password 'StrongDBPassword'" 
 ```
