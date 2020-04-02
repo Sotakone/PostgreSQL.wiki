@@ -74,3 +74,50 @@ CREATE EXTENSION postgis
 ```
 
 # Työajanseuranta
+
+```
+-- Database: tyoajan seuranta
+
+-- DROP DATABASE "tyoajan seuranta";
+
+CREATE DATABASE "tyoajan seuranta"
+    WITH 
+    OWNER = postgres
+    ENCODING = 'UTF8'
+    LC_COLLATE = 'fi_FI.UTF-8'
+    LC_CTYPE = 'fi_FI.UTF-8'
+    TABLESPACE = pg_default
+    CONNECTION LIMIT = -1;
+
+COMMENT ON DATABASE "tyoajan seuranta"
+    IS 'Sovellus mikrotuen työtuntien seurantaan.';
+```
+## Taulut
+### Henkilö
+```
+-- Table: public.henkilo
+
+-- DROP TABLE public.henkilo;
+
+CREATE TABLE public.henkilo
+(
+    henkiloid integer NOT NULL DEFAULT nextval('henkilo_henkiloid_seq'::regclass),
+    etunimi character varying(20) COLLATE pg_catalog."default" NOT NULL,
+    sukunimi character varying(30) COLLATE pg_catalog."default" NOT NULL,
+    CONSTRAINT henkilo_pkey PRIMARY KEY (henkiloid)
+)
+WITH (
+    OIDS = FALSE
+)
+TABLESPACE pg_default;
+
+ALTER TABLE public.henkilo
+    OWNER to postgres;
+
+GRANT SELECT ON TABLE public.henkilo TO exceluser;
+
+GRANT ALL ON TABLE public.henkilo TO postgres;
+
+COMMENT ON TABLE public.henkilo
+    IS 'Työntekijöiden henkilötiedot.';
+```
