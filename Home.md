@@ -76,7 +76,7 @@ Lisätään käyttäjälle "postgres" pääkäyttö-salasana.
 ```
 su -l
 su - postgres 
-psql -c "alter user postgres with password 'StrongDBPassword'" 
+psql -c "alter user postgres with password 'Q2werty'" 
 ```
 ## Webmin-palvelun asennus
 
