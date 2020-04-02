@@ -27,6 +27,7 @@ apt-get install open-vm-tools
 Oma käyttäjätunnus lisättiin super-user käyttäjiin.
 
 ```
+su -l
 usermod -aG sudo miikka
 ```
 
